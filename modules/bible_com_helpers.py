@@ -128,7 +128,7 @@ def get_letter_verse_pairs(meta):
             reading_code="Psalms 65:1",
             armenian_text="Ալէլուիա, ալէլուիա: Քեզ վայելէ օրհնութիւն, Աստուած, ի Սիոն, եւ քեզ տացին աղօթք յԵրուսաղէմ։",
             transliterated_text=transliteration.transliterate("Ալէլուիա, ալէլուիա: Քեզ վայելէ օրհնութիւն, Աստուած, ի Սիոն, եւ քեզ տացին աղօթք յԵրուսաղէմ։"),
-            niv_text="Praise awaits you, our God, in Zion;to you our vows will be fulfilled.",
+            niv_text="Hallelujah, Hallelujah. To thee is befitting praise, O God, in Sion / and prayers shall be given to thee in Jerusalem",
         )
         # todo add "the reading is from..."/առաքելոյն թղթոյն է ընթերցուածս
     ]
