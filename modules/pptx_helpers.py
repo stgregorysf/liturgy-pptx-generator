@@ -154,10 +154,7 @@ def create_sharagan_verse_pairs(sharagan_text: str):
         word_len = len(word)
         if current_len + word_len > 50 and current_chunk:
             arm_text = " ".join(current_chunk)
-            try:
-                phonetic = transliteration.transliterate(arm_text)
-            except Exception:
-                phonetic = ""
+
             try:
                 niv = googletrans.Translator().translate(arm_text).text
             except Exception:
@@ -167,7 +164,6 @@ def create_sharagan_verse_pairs(sharagan_text: str):
                 VersePair(
                     reading_code="",
                     armenian_text=arm_text,
-                    transliterated_text=phonetic,
                     niv_text=niv,
                 )
             )
@@ -179,10 +175,7 @@ def create_sharagan_verse_pairs(sharagan_text: str):
 
     if current_chunk:
         arm_text = " ".join(current_chunk)
-        try:
-            phonetic = transliteration.transliterate(arm_text)
-        except Exception:
-            phonetic = ""
+
         try:
             niv = googletrans.Translator().translate(arm_text).text
         except Exception:
@@ -192,7 +185,6 @@ def create_sharagan_verse_pairs(sharagan_text: str):
             VersePair(
                 reading_code="",
                 armenian_text=arm_text,
-                transliterated_text=phonetic,
                 niv_text=niv,
             )
         )

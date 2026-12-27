@@ -78,25 +78,24 @@ verse 2
 VersePair(
     reading_code="",
     armenian_text="Նոր ծաղիկ պայծառ ցուցաւ, այսօր ի նոր գերեզմանէն:",
-    transliterated_text=transliteration.transliterate("Նոր ծաղիկ պայծառ ցուցաւ, այսօր ի նոր գերեզմանէն:"),
+    # if you want to override this like below, you can.
+    # see https://github.com/stgregorysf/western-armenian-transliterator
+    # transliterated_text=transliteration.transliterate("Նոր ծաղիկ պայծառ ցուցաւ, այսօր ի նոր գերեզմանէն:"),
     niv_text="New flower that shone bright, today from the new grave.",
 ),
 VersePair(
     reading_code="",
     armenian_text="Երեւեալ լոյս յարութեան, աւետիս,",
-    transliterated_text=transliteration.transliterate("Երեւեալ լոյս յարութեան, աւետիս,"),
     niv_text="Revealed light of the resurrection, Good News.",
 ),
 VersePair(
     reading_code="",
     armenian_text="ի խաւարի ստուերաց մահու, աւետիս:",
-    transliterated_text=transliteration.transliterate("ի խաւարի ստուերաց մահու, աւետիս:"),
     niv_text="In the darkness of the shadow of death, Good News.",
 ),
 VersePair(
     reading_code="",
     armenian_text="Յարեաւ Քրիստոս, աւետիս:",
-    transliterated_text=transliteration.transliterate("Յարեաւ Քրիստոս, աւետիս:"),
     niv_text="Christ has arisen, Good News.",
 ),
 ```

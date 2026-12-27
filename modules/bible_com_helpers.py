@@ -100,17 +100,9 @@ def get_gospel_verse_pairs(meta) -> typing.Iterable[VersePair]:
                 # Reached the end of the requested range
                 break
 
-        try:
-            stg_transliteration = transliteration.transliterate(
-                arm_text
-            )
-        except Exception:
-            stg_transliteration = ''
-        
         verse_pairs.append(VersePair(
             reading_code=reading_code,
             armenian_text=arm_text,
-            transliterated_text=stg_transliteration,
             niv_text=niv_text,
         ))
 
@@ -127,7 +119,6 @@ def get_letter_verse_pairs(meta):
         VersePair(
             reading_code="Psalms 65:1",
             armenian_text="Ալէլուիա, ալէլուիա: Քեզ վայելէ օրհնութիւն, Աստուած, ի Սիոն, եւ քեզ տացին աղօթք յԵրուսաղէմ։",
-            transliterated_text=transliteration.transliterate("Ալէլուիա, ալէլուիա: Քեզ վայելէ օրհնութիւն, Աստուած, ի Սիոն, եւ քեզ տացին աղօթք յԵրուսաղէմ։"),
             niv_text="Hallelujah, Hallelujah. To thee is befitting praise, O God, in Sion / and prayers shall be given to thee in Jerusalem",
         )
         # todo add "the reading is from..."/առաքելոյն թղթոյն է ընթերցուածս
