@@ -19,8 +19,8 @@ logging.basicConfig(
 )
 
 WHATSAPP_MESSAGE_TEMPLATE = """
-Ասիկա այսօրուան Daily Worship-ի էջն է։
-{dailyreadings_url}
+Ասիկա այս Կիրակիին Daily Worship-ի էջն է։
+https://readings.stgregorysf.org/?redirect
 
 {apostolic_letter}
 
@@ -139,7 +139,6 @@ def main():
         meta = daily_readings_helpers.get_letter_metadata(soup)
         apostolic_letter = f'{meta.book_code} {meta.start_chapter}:{meta.start_verse} - {meta.end_chapter}:{meta.end_verse}'
         logging.info(WHATSAPP_MESSAGE_TEMPLATE.format(
-            dailyreadings_url=daily_url,
             apostolic_letter=apostolic_letter,
             before_reading=daily_readings_helpers.get_line_containing_phrase(soup, 'Ալէլուիա, ալէլուիա:'),
             bible_verse=bible_verse,
